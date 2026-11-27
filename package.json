@@ -1,0 +1,9 @@
+{
+  "name": "sk-rooms",
+  "version": "1.0.0",
+  "description": "SK Rooms AC & Non-AC Room Booking Website with Node.js Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

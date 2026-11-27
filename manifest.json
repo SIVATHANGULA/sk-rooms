@@ -1,0 +1,18 @@
+{
+  "name": "SK Rooms - AC & Non-AC Stays",
+  "short_name": "SK Rooms",
+  "description": "Book AC and Non-AC rooms in Alluri Sitharama Raju (ASR) District with live booking tracking.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/sk-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
